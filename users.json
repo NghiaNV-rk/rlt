@@ -1,0 +1,15 @@
+{
+  "redmineUrl": "https://sst.cloudmine.jp",
+  "users": [
+    {
+      "name": "Ninh_Van_Nghia",
+      "displayName": "Ninh Van Nghia",
+      "apiKey": "0c6a96316432f99c060fe6ba9493ccbd396fec86"
+    },
+    {
+      "name": "tran_thi_b",
+      "displayName": "Tran Thi B",
+      "apiKey": "YOUR_API_KEY_HERE"
+    }
+  ]
+}

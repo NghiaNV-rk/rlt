@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redmine Log Time</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Redmine Log Time</h1>
+    <span class="badge" id="url-badge">loading…</span>
+  </header>
+
+  <form class="card" id="form">
+    <p class="card-title">Time Entry</p>
+    <div class="form-grid">
+
+      <div class="field span-2">
+        <label for="url">Redmine URL</label>
+        <input id="url" type="url" placeholder="https://redmine.example.com" required />
+      </div>
+
+      <div class="field">
+        <label for="user">User</label>
+        <select id="user" required>
+          <option value="">— select —</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="issue">Issue ID</label>
+        <input id="issue" type="number" min="1" value="503505" placeholder="Issue ID" required />
+      </div>
+
+      <div class="field">
+        <label for="hours">Hours</label>
+        <input id="hours" type="number" min="0.25" step="0.25" value="8" required />
+      </div>
+
+      <div class="field">
+        <label for="date">Date</label>
+        <input id="date" type="date" required />
+      </div>
+
+      <div class="field">
+        <label for="activity">Activity</label>
+        <select id="activity">
+          <option value="9" selected>プロジェクト作業</option>
+        </select>
+      </div>
+
+      <div class="field span-2">
+        <label for="comment">Comment</label>
+        <textarea id="comment" placeholder="Work description (optional)"></textarea>
+      </div>
+
+      <div class="field span-2">
+        <label>Custom Fields</label>
+        <div class="cf-list" id="cf-list"></div>
+        <button type="button" class="btn-add-cf" id="btn-add-cf">+ Add custom field</button>
+      </div>
+
+    </div>
+    <button type="submit" class="btn-submit" id="btn-submit">Log Time</button>
+  </form>
+
+  <div class="card" id="result"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
